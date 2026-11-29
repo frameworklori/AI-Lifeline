@@ -114,3 +114,32 @@ AI-Lifeline shall incorporate a multi-party decision-making framework to distrib
 Decision-making authority must be accompanied by accountability.
 
 AI-Lifeline aims to protect human life while establishing a transparent, responsible, and legally sustainable emergency response ecosystem.
+
+
+---
+
+## 12. Research handoff — November 29, 2026
+
+**Status: design/research only. Not an emergency service. No live 911/119 calling, camera integration, autonomous detection, or clinical validation. Do not rely on this repository in an emergency.**
+
+The expanded proposal now includes child-accessible *indirect* requests (Mode A+), hands-free rescue for a speaking but immobilized adult (Mode A), optional household sensors and consent-scoped camera evidence, **three parallel channels** (Emergency / Care / Family), a deterministic emergency communication kernel, closed-loop professional handover, and independent governance/financial risk management. Camera or family participation must **never gate or block access to emergency assistance**.
+
+Research documents and developer instructions:
+
+- [Project scope and decision register](docs/PROJECT_BRIEF.md)
+- [Architecture and operational modes](docs/ARCHITECTURE.md)
+- [User journeys and use cases](docs/USE_CASES.md)
+- [Safety requirements and handover](docs/SAFETY_REQUIREMENTS.md)
+- [Consent and camera privacy](docs/CONSENT_PRIVACY.md)
+- [Threat model](docs/THREAT_MODEL.md)
+- [Risk, liability, and insurance](docs/RISK_GOVERNANCE.md)
+- [Evaluation and simulation](docs/VALIDATION_PLAN.md)
+- [Development roadmap and backlog](docs/ROADMAP.md)
+- [Research claims and source-verification ledger](research/EVIDENCE_LEDGER.md)
+- [Codex execution brief](CODEX_TASK.md) and [coding agent guardrails](AGENTS.md)
+
+**Important:** These documents contain hypotheses and design proposals, not certified medical guidance, validated incident detection, or permission to call emergency services. Any real-world integration requires expert, platform, telecom, dispatcher, and legal review.
+
+- [Research history](docs/RESEARCH_HISTORY.md)
+- [Simulation instructions and limits](simulation/README.md)
+- [Safety test and scenario coverage](docs/PROTOTYPE_COVERAGE.md)
