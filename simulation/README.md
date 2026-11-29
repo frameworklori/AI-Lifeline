@@ -54,3 +54,13 @@ consent, queue/capacity simulation and clinical/economic evaluations remain
 unimplemented. See [coverage](../docs/PROTOTYPE_COVERAGE.md) and the
 [roadmap](../docs/ROADMAP.md). Test success demonstrates software behavior only;
 it does not establish clinical reliability or any benefit to patients.
+
+
+## Companion transition scenarios
+
+`tests/test_emergency_transition.py` adds synthetic reported-anaphylaxis and
+conversation-interruption cases. `conversation_interrupted(now=...)` records
+unknown cause without cancelling the request or resetting its deadline. Silence
+while idle never starts contact. State survives only within the running process,
+not restart or power loss. Stale medical statements remain unverified inert
+source evidence; no medical-memory database or clinical verification is present.

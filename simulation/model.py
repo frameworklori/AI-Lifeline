@@ -162,6 +162,15 @@ class Simulation:
         if self.state == State.CONNECTING and self._deadline is not None and now >= self._deadline:
             self._move(State.EXPIRED)
 
+    def conversation_interrupted(self, *, now: float) -> None:
+        """Loss of dialogue is neither cancellation nor evidence of incapacity.
+
+        Preserve the request and existing connection deadline. This method also
+        works while idle: silence alone never creates an emergency request.
+        """
+        self.tick(now)
+        self._audit.append("SIMULATED:CONVERSATION_INTERRUPTED_CAUSE_UNKNOWN")
+
     def acknowledge(self, *, actor: str, event_id: str, live: bool, now: float) -> bool:
         self.tick(now)
         if (self.state != State.CONNECTING or actor != "simulated_professional"

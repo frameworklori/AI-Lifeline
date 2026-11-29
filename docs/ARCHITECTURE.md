@@ -53,3 +53,8 @@ Do not display unvalidated medical diagnoses. Do not claim success before a reci
 3. Embedded personal AI/OS capability: potential habit/access advantage but concentrated vendor/rollout risk, contracts and OS integration required.
 
 Separate communication kernel updates and signing keys from generative model updates. Rollback or disable unvalidated autonomous triggers without disabling human-requested emergency access.
+
+
+## Companion transition and emergency memory boundary
+
+Separate dialogue-session state from emergency-event state. Loss of dialogue cannot cancel or certify an event. Add an optional [Emergency Medical Memory](EMERGENCY_MEDICAL_MEMORY.md) service outside the communication kernel: provenance verification, scoped disclosure and revocation never become routing gates. The [transition protocol](EMERGENCY_TRANSITION.md) specifies future durable receipts and recovery; the current model only retains state in process memory. No persistent patient records or real disclosure service exists.

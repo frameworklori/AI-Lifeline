@@ -29,3 +29,24 @@ One faulty model release affecting millions; supply chain/OS outages; simultaneo
 After near miss or harm: preserve privacy-limited provenance; convene independent safety investigation; compare counterfactuals and avoid blaming a single end user; distinguish preventable error, system design flaw, underlying disease, and dispatch-resource scarcity. Publish appropriately redacted findings and corrective actions. Protect against misuse of sensitive records.
 
 No financial/actuarial or legal framework has yet been validated for deployment.
+
+
+## Companion transition risk register (research additions)
+
+| Hazard | Required control | Current evidence / open review |
+| --- | --- | --- |
+| Request lost when dialogue stops | Separate event/session lifecycles; retain original instruction | In-memory interruption tests only; durable recovery deferred |
+| Silence mistaken for unconsciousness | Record unknown cause; no silence-only autonomous escalation | Idle-interruption test; medical incapacity determination not implemented |
+| Old or invented medical memory treated as fact | Provenance, verification tiers, review timestamps, conflicts and revocation | Specification and inert-source test; no verified clinical store |
+| Wrong saved address or unsafe family contact | Current-location uncertainty, confirmation and independent safe-contact permissions | Design only for location; synthetic contact tests |
+| Replayed request or stale retry acknowledgement | Device trust, attempt binding, idempotency, accessible human-request path | Future protocol/security review; model only binds acknowledgement to event |
+| Power/network loss during transition | Observable failure; approved fallback and durable reconciliation | Fake transport failure/retry tested; no physical reliability claim |
+| Model update misses explicit or indirect request | Independent kernel, subgroup evaluation and rollback | Synthetic context-version tests; no recognizer validation |
+| Camera breach or footage used as diagnosis | Scoped household authorization, independent logs, no diagnostic authority | Metadata checks only; household/legal/security review required |
+| User trusts simulation as emergency service | Clear no-real-connection status and research-only instructions | Every protocol status labeled; usability research still needed |
+
+Owner roles proposed for review: protocol/security engineers for event integrity,
+qualified clinicians for record verification, dispatcher partners for communication,
+accessibility/safeguarding experts for children and older adults, and privacy/legal
+specialists for consent. No operational duty assignment establishes legal immunity
+or guarantees insurance coverage. These additions do not approve deployment.

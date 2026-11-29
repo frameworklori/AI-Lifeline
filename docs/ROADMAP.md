@@ -34,3 +34,15 @@
 ## First development PR suggested scope
 
 Create `simulation/` with typed event definitions, fake phone adapter, privacy-safe mock audit logs and invariant unit tests; README must display an explicit *simulation only* banner. **Do not implement real calling, recording, ongoing surveillance or autonomous patient classification.**
+
+
+## Companion-to-emergency transition workstream
+
+- [x] Specify UC-07, Emergency Medical Memory, transition and failure handling.
+- [x] Test synthetic request retention when dialogue stops, idle silence, stale source data, unavailable cameras and failed handover.
+- [ ] Design encrypted minimal event persistence, restart/power-loss reconciliation, attempt-bound acknowledgements and duplicate prevention.
+- [ ] Implement and independently review source verification, medical record freshness/conflicts, revocable disclosure and receipt minimization using synthetic records first.
+- [ ] Validate explicit/indirect recognition, false positives/negatives, replay risk, child/older-adult accessibility and device authentication without real distress or emergency calls.
+- [ ] Obtain dispatcher/platform/clinical/privacy partners and jurisdiction-specific review before any separately authorized test infrastructure.
+
+Checked items are documentation/model work, not evidence of clinical safety or deployable capabilities. No live monitoring, emergency calling, autonomous diagnosis or camera integration is authorized.

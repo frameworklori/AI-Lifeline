@@ -38,3 +38,10 @@
 
 - Test partial failures and transparently indicate that the device cannot communicate.
 - If local fallbacks exist (native cellular/SOS, Wi-Fi calling, hardware alarm, offline address notice), evaluate separately. Never fabricate a successful handoff.
+
+
+## UC-07 — Continuous companion to emergency communication
+
+A synthetic user reports suspected anaphylaxis and explicitly requests emergency help during ordinary conversation, then stops responding. Preserve their words and request independently of dialogue. Do not diagnose from the words or optional video; no medical memory, camera or family gate. Silence without a request remains an unknown interruption.
+
+Executable scenarios in `tests/test_emergency_transition.py` cover interrupted conversation after the request, silence while idle, unavailable camera, stale unverified history, network failure and explicit fake retry, unsuccessful handover, and silence after authorized cancellation/completion. Recognition is fixture-labeled, not an implemented NLP capability. See [transition specification](EMERGENCY_TRANSITION.md).

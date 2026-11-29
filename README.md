@@ -143,3 +143,19 @@ Research documents and developer instructions:
 - [Research history](docs/RESEARCH_HISTORY.md)
 - [Simulation instructions and limits](simulation/README.md)
 - [Safety test and scenario coverage](docs/PROTOTYPE_COVERAGE.md)
+
+
+## Continuous AI Companion to Emergency Rescue Transition
+
+**Research proposal and simulation only. This software cannot contact emergency services, monitor users, diagnose a condition, or provide rescue.**
+
+A consenting user's ordinary conversation with a personal AI may include an explicit emergency request followed by loss of communication. For example, the user reports breathing difficulty and suspected anaphylaxis and asks for emergency help. The reported condition remains the user's statement, not an AI diagnosis.
+
+**When a human can no longer continue communicating, a previously authorized emergency request should not disappear with the conversation.** Silence alone is not proof of unconsciousness and must not create an autonomous emergency determination. A previously initiated request continues independently of dialogue, medical-profile retrieval, camera availability and family approval, with honest failure and acknowledgement status.
+
+The proposed Emergency Medical Memory separates verified source records, user-confirmed information and uncertain AI hypotheses. Storage and minimum-necessary responder disclosure require separate revocable authorization; ordinary chat is never automatically a verified medical record.
+
+- [Emergency transition state machine and failure handling](docs/EMERGENCY_TRANSITION.md)
+- [Emergency Medical Memory specification](docs/EMERGENCY_MEDICAL_MEMORY.md)
+
+Currently implemented: in-memory synthetic request retention across simulated conversation interruption, fake connection failures, explicit fake handover, and metadata-only camera checks. Future requirements include verified medical sources, secure persistence and recovery, device authentication/accessibility, authorized responder integration, household consent and independent validation. No live integration or clinical benefit is claimed.

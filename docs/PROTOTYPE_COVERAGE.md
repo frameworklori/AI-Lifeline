@@ -53,3 +53,19 @@ accessibility, safeguarding, security and jurisdiction-specific legal questions
 require qualified review and separately authorized test infrastructure. No live
 calling, triage, camera or deployment capability is enabled by this PR. No license
 was selected on the owner's behalf. Do not merge without owner approval.
+
+
+## UC-07 extension
+
+The follow-up companion-transition request adds `EMERGENCY_TRANSITION.md`,
+`EMERGENCY_MEDICAL_MEMORY.md` and six tests in `tests/test_emergency_transition.py`.
+`conversation_interrupted` preserves the event and original deadline, records an
+unknown cause, and never starts a request while idle. Tests cover reported
+anaphylaxis (not diagnosis), camera unavailability, stale unverified source data,
+failed communication, late/missing handover and terminal-state preservation.
+
+Medical memory is a specification, not a working verified record store. Tests do
+not establish freshness enforcement, real consent, NLP recognition, clinical
+validity or persistence through power loss. This extension updates the imported
+architecture, use cases, roadmap and risk register; the original handoff remains
+available separately in the extracted source package.
