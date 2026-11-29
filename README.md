@@ -114,3 +114,48 @@ AI-Lifeline shall incorporate a multi-party decision-making framework to distrib
 Decision-making authority must be accompanied by accountability.
 
 AI-Lifeline aims to protect human life while establishing a transparent, responsible, and legally sustainable emergency response ecosystem.
+
+
+---
+
+## 12. Research handoff — November 29, 2026
+
+**Status: design/research only. Not an emergency service. No live 911/119 calling, camera integration, autonomous detection, or clinical validation. Do not rely on this repository in an emergency.**
+
+The expanded proposal now includes child-accessible *indirect* requests (Mode A+), hands-free rescue for a speaking but immobilized adult (Mode A), optional household sensors and consent-scoped camera evidence, **three parallel channels** (Emergency / Care / Family), a deterministic emergency communication kernel, closed-loop professional handover, and independent governance/financial risk management. Camera or family participation must **never gate or block access to emergency assistance**.
+
+Research documents and developer instructions:
+
+- [Project scope and decision register](docs/PROJECT_BRIEF.md)
+- [Architecture and operational modes](docs/ARCHITECTURE.md)
+- [User journeys and use cases](docs/USE_CASES.md)
+- [Safety requirements and handover](docs/SAFETY_REQUIREMENTS.md)
+- [Consent and camera privacy](docs/CONSENT_PRIVACY.md)
+- [Threat model](docs/THREAT_MODEL.md)
+- [Risk, liability, and insurance](docs/RISK_GOVERNANCE.md)
+- [Evaluation and simulation](docs/VALIDATION_PLAN.md)
+- [Development roadmap and backlog](docs/ROADMAP.md)
+- [Research claims and source-verification ledger](research/EVIDENCE_LEDGER.md)
+- [Codex execution brief](CODEX_TASK.md) and [coding agent guardrails](AGENTS.md)
+
+**Important:** These documents contain hypotheses and design proposals, not certified medical guidance, validated incident detection, or permission to call emergency services. Any real-world integration requires expert, platform, telecom, dispatcher, and legal review.
+
+- [Research history](docs/RESEARCH_HISTORY.md)
+- [Simulation instructions and limits](simulation/README.md)
+- [Safety test and scenario coverage](docs/PROTOTYPE_COVERAGE.md)
+
+
+## Continuous AI Companion to Emergency Rescue Transition
+
+**Research proposal and simulation only. This software cannot contact emergency services, monitor users, diagnose a condition, or provide rescue.**
+
+A consenting user's ordinary conversation with a personal AI may include an explicit emergency request followed by loss of communication. For example, the user reports breathing difficulty and suspected anaphylaxis and asks for emergency help. The reported condition remains the user's statement, not an AI diagnosis.
+
+**When a human can no longer continue communicating, a previously authorized emergency request should not disappear with the conversation.** Silence alone is not proof of unconsciousness and must not create an autonomous emergency determination. A previously initiated request continues independently of dialogue, medical-profile retrieval, camera availability and family approval, with honest failure and acknowledgement status.
+
+The proposed Emergency Medical Memory separates verified source records, user-confirmed information and uncertain AI hypotheses. Storage and minimum-necessary responder disclosure require separate revocable authorization; ordinary chat is never automatically a verified medical record.
+
+- [Emergency transition state machine and failure handling](docs/EMERGENCY_TRANSITION.md)
+- [Emergency Medical Memory specification](docs/EMERGENCY_MEDICAL_MEMORY.md)
+
+Currently implemented: in-memory synthetic request retention across simulated conversation interruption, fake connection failures, explicit fake handover, and metadata-only camera checks. Future requirements include verified medical sources, secure persistence and recovery, device authentication/accessibility, authorized responder integration, household consent and independent validation. No live integration or clinical benefit is claimed.
