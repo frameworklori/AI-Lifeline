@@ -94,3 +94,23 @@ Don't just tell humans how to survive. Help them survive.
 AI should earn human trust by saving lives, not merely generating answers.
 
 — Lori's Mission
+
+## Shared Decision-Making and Risk Accountability Framework
+
+AI-Lifeline shall incorporate a multi-party decision-making framework to distribute decision-making risks and establish clear accountability among AI service providers, users, authorized family members, caregivers, healthcare professionals, and emergency responders.
+
+### Core Principles
+
+- **Shared Decision-Making:** AI should not be the sole decision-maker in uncertain, non-immediate emergency situations.
+- **Human Verification:** Authorized family members or trusted caregivers may provide contextual information and physical verification.
+- **Risk Distribution:** Decision-making risks should be distributed according to each participant's authority, capability, and duty of care.
+- **Decision Traceability:** Critical assessments, communications, authorizations, and decisions should be securely documented for subsequent review.
+- **Emergency Override:** Life-threatening emergencies must bypass unnecessary verification procedures.
+- **Legal Accountability:** Participation in shared decision-making does not automatically transfer liability or exempt any party from its legal obligations.
+- **Non-Discrimination:** Medical or psychiatric history must not independently justify denying or delaying necessary emergency assistance.
+
+### Design Philosophy
+
+Decision-making authority must be accompanied by accountability.
+
+AI-Lifeline aims to protect human life while establishing a transparent, responsible, and legally sustainable emergency response ecosystem.
