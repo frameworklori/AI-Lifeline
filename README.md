@@ -114,3 +114,19 @@ AI-Lifeline shall incorporate a multi-party decision-making framework to distrib
 Decision-making authority must be accompanied by accountability.
 
 AI-Lifeline aims to protect human life while establishing a transparent, responsible, and legally sustainable emergency response ecosystem.
+
+## Intellectual Property and Rights Reservation
+
+**Original Concept Initiator: Lori Chingfang Suzuki (frameworklori)**
+
+Copyright © 2026 Lori Chingfang Suzuki, to the extent of her legally protected original contributions.
+
+All applicable rights are reserved by their respective rights holders.
+
+AI-Lifeline is publicly accessible for research, transparency, and discussion. Public availability does not constitute the granting of an open-source license.
+
+No permission for reproduction, modification, redistribution, or commercial exploitation of copyright-protected materials is granted beyond applicable law, GitHub's Terms of Service, or separately authorized permissions.
+
+Future licensing and collaboration policies remain subject to review and approval.
+
+This notice does not claim exclusive ownership of abstract ideas or independently developed technologies.
